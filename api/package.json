@@ -1,0 +1,18 @@
+{
+  "name": "cup-schedule-api",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Minimal SQLite API for last cup schedule JSON snapshot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "sql.js": "^1.12.0"
+  }
+}
