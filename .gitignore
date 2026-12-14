@@ -1,0 +1,9 @@
+node_modules/
+api/node_modules/
+api/data/
+.env
+.env.*
+
+# n8n workflow export (contains API keys)
+Cup Schedule.json
+.cursor/
